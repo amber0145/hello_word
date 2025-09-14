@@ -1,6 +1,6 @@
 helllo kitty
 
-main(){
+main(511){
 
 
 }
